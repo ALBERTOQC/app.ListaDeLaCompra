@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/white">
+
+    <TextView
+        android:id="@+id/txttitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="¿Y COMO TE GUSTARIA COMPARTIRLA?"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:background="@color/black"
+        android:gravity="center"
+        android:padding="12dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnSMS"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="8dp"
+        android:background="#DDDDDD"
+        android:textStyle="bold"
+        android:text="Enviar SMS"
+        android:textColor="@android:color/black"
+        app:layout_constraintEnd_toStartOf="@id/btnOtros"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txttitulo"/>
+
+    <Button
+        android:id="@+id/btnOtros"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="36dp"
+        android:text="Otros"
+        android:background="#DDDDDD"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnSMS"
+        app:layout_constraintTop_toBottomOf="@id/txttitulo" />
+
+    <LinearLayout
+        android:id="@+id/linearProgramar"
+        android:layout_width="274dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="76dp"
+        android:background="@color/black"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnSMS">
+
+        <CheckBox
+            android:id="@+id/checkPrograma"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¿Te gustaría programarlo para más tarde?"
+            android:textColor="@android:color/white"
+            android:textSize="15sp"
+            android:buttonTint="@android:color/white"
+            />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtTituloDos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="60dp"
+        android:background="#DDDDDD"
+        android:padding="6dp"
+        android:text="Dime una fecha y una hora"
+        android:textColor="#333333"
+        android:textSize="17sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/linearProgramar" />
+
+
+    <TextView
+        android:id="@+id/txtFecha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="56dp"
+        android:text="Fecha:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtTituloDos" />
+
+    <EditText
+        android:id="@+id/ediFecha"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:hint="dd/mm/aaaa"
+        android:inputType="datetime"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@id/txtFecha"
+        app:layout_constraintTop_toTopOf="@id/txtFecha" />
+
+    <TextView
+        android:id="@+id/txtHora"
+        android:layout_width="43dp"
+        android:layout_height="30dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="40dp"
+        android:text="Hora:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ediFecha" />
+
+    <EditText
+        android:id="@+id/ediHora"
+        android:layout_width="231dp"
+        android:layout_height="51dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"
+        android:hint="hh:mm"
+        android:inputType="time"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@id/txtHora"
+        app:layout_constraintTop_toTopOf="@id/txtHora" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

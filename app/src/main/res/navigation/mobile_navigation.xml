@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/crearNuevaLista">
+
+    <fragment
+        android:id="@+id/crearNuevaLista"
+        android:name="es.albertqc.tarea4_alberto_quismondo_carbonell.ui.crear_nueva_lista.CrearListaFragment"
+        android:label="Crear Nueva Lista"
+        tools:layout="@layout/fragment_crear_lista" />
+    <fragment
+        android:id="@+id/consultarListasCompra"
+        android:name="es.albertqc.tarea4_alberto_quismondo_carbonell.ui.consultar_listas.ConsultaListasCompraFragment"
+        android:label="Consultar Listas"
+        tools:layout="@layout/fragment_consulta_listas_compra" />
+
+    <fragment
+        android:id="@+id/crearNuevoArtículo"
+        android:name="es.albertqc.tarea4_alberto_quismondo_carbonell.ui.crear_articulo.CrearNuevoArticuloFragment"
+        android:label="Crear Articulo"
+        tools:layout="@layout/fragment_crear_nuevo_articulo" />
+    <fragment
+        android:id="@+id/compartirLista"
+        android:name="es.albertqc.tarea4_alberto_quismondo_carbonell.ui.compartir_lista.CompartirLista"
+        android:label="compartir_lista"
+        tools:layout="@layout/compartir_lista" />
+</navigation>

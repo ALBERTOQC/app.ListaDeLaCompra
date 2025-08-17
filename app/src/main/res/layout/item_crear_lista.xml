@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+
+        <!-- Nombre del producto arriba -->
+        <TextView
+            android:id="@+id/etiquetaNombre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Producto"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Descripción debajo del nombre -->
+        <TextView
+            android:id="@+id/etiquetaDescripcion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Descripción del producto"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/etiquetaNombre"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Imagen del producto a la izquierda -->
+        <ImageView
+            android:id="@+id/imagenProducto"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_launcher_foreground"
+            app:layout_constraintTop_toBottomOf="@id/etiquetaDescripcion"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Precio a la derecha de la imagen -->
+        <TextView
+            android:id="@+id/txPrecio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Precio:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="@id/imagenProducto"
+            app:layout_constraintStart_toEndOf="@id/imagenProducto"
+            android:layout_marginStart="16dp" />  <!-- <- CAMBIO AQUÍ -->
+
+
+        <TextView
+            android:id="@+id/precio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9.99€"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="@id/txPrecio"
+            app:layout_constraintStart_toEndOf="@id/txPrecio"
+            app:layout_constraintBaseline_toBaselineOf="@id/txPrecio"
+            android:layout_marginStart="4dp" />
+
+        <!-- Unidades debajo del precio -->
+        <TextView
+            android:id="@+id/txtUnidades"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Unidades:"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/txPrecio"
+            app:layout_constraintStart_toStartOf="@id/txPrecio"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/unidades"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:hint="0"
+            android:inputType="number"
+            android:textSize="16sp"
+            app:layout_constraintStart_toEndOf="@id/txtUnidades"
+            app:layout_constraintTop_toTopOf="@id/txtUnidades" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>
